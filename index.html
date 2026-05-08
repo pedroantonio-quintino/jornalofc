@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Jornal do 3º ano de Ciências Humanas da Etec Sebrae – notícias e análises">
+    <title>Jornal do 3º Ano de CH – Edição Online</title>
+    
+    <!-- CSS único -->
+    <link rel="stylesheet" href="Jornal 2ch/css/style.css">
+    
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+    <div class="container header-flex">
+        <div class="logo-area">
+            <!-- IMPORTANTE: verifique o nome do arquivo. Pode ser "logoj2.jpg" em vez de "lojoj2.jpg" -->
+            <img src="Jornal 2ch/Media/l5.png" alt="Logo Jornal do 3º Ano CH" class="logo-img" style="width: 140px; height: auto; display: block; border: none; border-radius: 0; box-shadow: none;">
+            <h1>Jornal do 3º Ano<br><span>Ciências Humanas</span></h1>
+        </div>
+        <div class="header-meta">
+            <span class="school">Etec Sebrae</span>
+            <span class="edition">Edição: Pedro Antonio e Pedro Arguejes</span>
+        </div>
+    </div>
+    <nav class="main-nav" aria-label="Menu principal">
+        <ul class="nav-list container">
+            <!-- MENU SEM LINKS PARA INSS E GAZA -->
+            <li class="dropdown"><a href="#">Atualidades</a><ul class="dropdown-menu"><li><a href="Jornal 2ch/ia.html">Inteligência Artificial</a></li><li><a href="Jornal 2ch/CONNECTICUT.html">Relações Internacionais</a></li><li><a href="Jornal 2ch/bioma.html">Bioma</a></li></ul></li>
+            <li class="dropdown"><a href="#">Política</a><ul class="dropdown-menu"><li><a href="Jornal 2ch/crise.html">EUA | CHINA</a></li><li><a href="Jornal 2ch/trump.html">EUA VS HARVARD</a></li></ul></li>
+            <li class="dropdown"><a href="#">Economia</a><ul class="dropdown-menu"><li><a href="Jornal 2ch/comercio.html">Comércio Varejista</a></li><li><a href="Jornal 2ch/gripe.html">Gripe Aviária</a></li><li><a href="Jornal 2ch/turismo.html">Turismo econômico</a></li><li><a href="Jornal 2ch/dolar.html">Dólar</a></li></ul></li>  
+            <li class="dropdown"><a href="#">Esportes</a><ul class="dropdown-menu"><li><a href="Jornal 2ch/luta.html">Luta</a></li><li><a href="Jornal 2ch/bet.html">Apostas</a></li><li><a href="Jornal 2ch/feminino.html">Skate feminino</a></li><li><a href="Jornal 2ch/flav.html">Ginástica</a></li></ul></li>
+            <li class="dropdown"><a href="#">Arte & Cultura</a><ul class="dropdown-menu"><li><a href="Jornal 2ch/musica.html">Música</a></li><li><a href="Jornal 2ch/versace.html">Versace</a></li><li><a href="Jornal 2ch/bia.html">Cinema</a></li><li><a href="Jornal 2ch/literatura.html">Literatura</a></li></ul></li>
+            <li><a href="Jornal 2ch/sobrenos.html">Sobre Nós</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <!-- Carrossel de destaque -->
+        <section class="featured-carousel" aria-label="Notícias em destaque">
+            <div class="carousel-viewport">
+                <div class="carousel-track"></div>
+                <button class="carousel-btn prev" aria-label="Anterior">❮</button>
+                <button class="carousel-btn next" aria-label="Próximo">❯</button>
+                <div class="carousel-indicators"></div>
+            </div>
+        </section>
+
+        <!-- Layout de jornal com grid + sidebar -->
+        <div class="container">
+            <div class="newspaper-layout">
+                <!-- Coluna principal: últimas notícias -->
+                <div class="main-column">
+                    <div class="section-header">
+                        <h2> Últimas Notícias</h2>
+                        <span class="header-line"></span>
+                    </div>
+                    <div class="news-grid" id="newsGrid"></div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="sidebar-card">
+                        <h3>📝 Editorial</h3>
+                        <p>A informação de qualidade é a base da cidadania. Nosso compromisso é com a verdade e o pensamento crítico.</p>
+                        <a href="Jornal 2ch/sobrenos.html" class="read-more">Leia mais →</a>
+                    </div>
+                    <br>
+
+                  <div class="sidebar-card">
+    <h3>📊 Mais lidas da semana</h3>
+    <ol class="top-list two-columns">
+        <li><a href="Jornal 2ch/karate.html">A gênese do karate e kobudo</a></li>
+        <li><a href="Jornal 2ch/ia.html">A mente humana na era da IA</a></li>
+        <li><a href="Jornal 2ch/dolar.html">O dólar em declínio?</a></li>
+        <li><a href="Jornal 2ch/gaza.html">Guerra em Gaza</a></li>
+        <li><a href="Jornal 2ch/versace.html">A nova era da Versace</a></li>
+        <li><a href="Jornal 2ch/turismo.html">Turismo econômico no Brasil</a></li>
+        <li><a href="Jornal 2ch/comercio.html">BYD ultrapassa Toyota</a></li>
+        <li><a href="Jornal 2ch/bet.html">Impacto das apostas esportivas</a></li>
+        <li><a href="Jornal 2ch/trump.html">EUA vs Harvard</a></li>
+        <li><a href="Jornal 2ch/flav.html">Força e superação na ginástica</a></li>
+        <li><a href="Jornal 2ch/musica.html">Virada Cultural 2025</a></li>
+        <li><a href="Jornal 2ch/bioma.html">Plastisfera: o novo bioma</a></li>
+        <li><a href="Jornal 2ch/gripe.html">Gripe aviária no Brasil</a></li>
+        <li><a href="Jornal 2ch/inss.html">INSS: vilão dos brasileiros?</a></li>
+        <li><a href="Jornal 2ch/literatura.html">Festival Poesia no Centro</a></li>
+        <li><a href="Jornal 2ch/feminino.html">As novas Rayssas (skate)</a></li>
+        <li><a href="Jornal 2ch/CONNECTICUT.html">Cativeiro em Connecticut</a></li>
+        <li><a href="Jornal 2ch/crise.html">Rivalidade EUA e China</a></li>
+        <li><a href="Jornal 2ch/bia.html">Filme "Ainda Estou Aqui"</a></li>
+    </ol>
+</div>
+
+                    <br>
+
+                 <div class="sidebar-card">
+    <h3> Nossa Equipe</h3>
+    <ul class="colunistas-list">
+        <li><strong>Pedro Antonio</strong> – Editor / Tecnologia</li>
+        <li><strong>Pedro Arguejes</strong> – Editor / Economia</li>
+        <li><strong>Thaina Rodrigues</strong> – Economia global</li>
+        <li><strong>Isabelli Camacho</strong> – Meio ambiente</li>
+        <li><strong>Douglas Ramos</strong> – Música e eventos</li>
+        <li><strong>Bernardo Garcia</strong> – Música e eventos</li>
+        <li><strong>Miguel Pena</strong> – Esportes / Luta</li>
+        <li><strong>Luis Quintino</strong> – Ginástica</li>
+        <li><strong>Leonardo Noventa</strong> – Ginástica</li>
+        <li><strong>Ana Júlia Theodoro</strong> – Ginástica</li>
+        <li><strong>Victor Mattos</strong> – Geopolítica</li>
+        <li><strong>João Teixeira</strong> – Economia / Varejo</li>
+        <li><strong>Catarina Vasconcelos</strong> – Moda / Versace</li>
+        <li><strong>Kethlen Ferreira</strong> – Turismo</li>
+        <li><strong>Maria Fernanda Lira</strong> – Turismo</li>
+        <li><strong>Ana Beatriz Baptista</strong> – Política / EUA</li>
+        <li><strong>Sabrina Santos</strong> – Cultura / Poesia</li>
+        <li><strong>Julia Salustiano</strong> – Saúde / Gripe aviária</li>
+        <li><strong>Ana Beatriz Santos S.</strong> – Skate / Cinema</li>
+        <li><strong>Alanna Elysa M.</strong> – Skate / Cinema</li>
+        <li><strong>Gabriela Lourenço</strong> – Internacional / Connecticut</li>
+        <li><strong>Ana Clara Silva</strong> – Internacional / Connecticut</li>
+        <li><strong>Gabriela Andrade</strong> – Apostas esportivas</li>
+        <li><strong>Amanda Mesquita</strong> – Apostas esportivas</li>
+    </ul>
+</div>
+
+                  <div class="sidebar-card">
+    <h3>📊 Mais lidas da semana</h3>
+    <ol class="top-list two-columns">
+        <li><a href="Jornal 2ch/karate.html">A gênese do karate e kobudo</a></li>
+        <li><a href="Jornal 2ch/ia.html">A mente humana na era da IA</a></li>
+        <li><a href="Jornal 2ch/dolar.html">O dólar em declínio?</a></li>
+        <li><a href="Jornal 2ch/gaza.html">Guerra em Gaza</a></li>
+        <li><a href="Jornal 2ch/versace.html">A nova era da Versace</a></li>
+        <li><a href="Jornal 2ch/turismo.html">Turismo econômico no Brasil</a></li>
+        <li><a href="Jornal 2ch/comercio.html">BYD ultrapassa Toyota</a></li>
+        <li><a href="Jornal 2ch/bet.html">Impacto das apostas esportivas</a></li>
+        <li><a href="Jornal 2ch/trump.html">EUA vs Harvard</a></li>
+        <li><a href="Jornal 2ch/flav.html">Força e superação na ginástica</a></li>
+        <li><a href="Jornal 2ch/musica.html">Virada Cultural 2025</a></li>
+        <li><a href="Jornal 2ch/bioma.html">Plastisfera: o novo bioma</a></li>
+        <li><a href="Jornal 2ch/gripe.html">Gripe aviária no Brasil</a></li>
+        <li><a href="Jornal 2ch/inss.html">INSS: vilão dos brasileiros?</a></li>
+        <li><a href="Jornal 2ch/literatura.html">Festival Poesia no Centro</a></li>
+        <li><a href="Jornal 2ch/feminino.html">As novas Rayssas (skate)</a></li>
+        <li><a href="Jornal 2ch/CONNECTICUT.html">Cativeiro em Connecticut</a></li>
+        <li><a href="Jornal 2ch/crise.html">Rivalidade EUA e China</a></li>
+        <li><a href="Jornal 2ch/bia.html">Filme "Ainda Estou Aqui"</a></li>
+    </ol>
+</div>
+
+                    <div class="sidebar-card">
+                        <h3>Expediente</h3>
+                        <p>Estudantes do 3º Ano de CH – Etec Sebrae<br>Orientação: Prof. Augusto Cesar Vassilopoulos</p>
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <nav class="footer-nav">
+                <a href="Jornal 2ch/relateerro.html">Reportar erro</a>
+                <a href="https://www.instagram.com/grupo.apolo.dancas.gregas/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </nav>
+            <p class="copyright">&copy; 2025 Jornal do 3º Ano de Ciências Humanas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript único (corrigido e sem repetições) -->
+    <script src="Jornal 2ch/js/script.js" defer></script>
+</body>
+</html>

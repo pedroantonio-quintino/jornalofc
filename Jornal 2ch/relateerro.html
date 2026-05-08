@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <meta name="description" content="Relate erros, sugira melhorias ou dê feedback para o Jornal do 3º Ano de CH">
+    <title>Jornal do 3º Ano de CH – Relate um Erro</title>
+    
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
+    
+    <!-- CSS globais + específico -->
+   
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+          <div class="container header-flex">
+        <div class="logo-area">
+            <!-- IMPORTANTE: verifique o nome do arquivo. Pode ser "logoj2.jpg" em vez de "lojoj2.jpg" -->
+            <img src="media/l5.png" alt="Logo Jornal do 3º Ano CH" class="logo-img" style="width: 140px; height: auto; display: block; border: none; border-radius: 0; box-shadow: none;">
+            <h1>Jornal do 3º Ano<br><span>Ciências Humanas</span></h1>
+        </div>
+            <div class="header-meta">
+                <span class="school">Etec Sebrae</span>
+            </div>
+        </div>
+        <!-- Menu sem links de INSS e Gaza (conforme solicitado) -->
+        <nav class="main-nav" aria-label="Menu principal">
+            <ul class="nav-list container">
+                <li class="dropdown">
+                    <a href="#" aria-haspopup="true">Atualidades</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="ia.html">Inteligência Artificial (IA)</a></li>
+                        <li><a href="CONNECTICUT.html">Relações Internacionais</a></li>
+                        <li><a href="bioma.html">Bioma</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" aria-haspopup="true">Política</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="crise.html">EUA | CHINA</a></li>
+                        <li><a href="trump.html">EUA VS HARVARD</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" aria-haspopup="true">Economia</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="comercio.html">Comércio Varejista</a></li>
+                        <li><a href="gripe.html">Gripe Aviária</a></li>
+                        <li><a href="turismo.html">Turismo econômico</a></li>
+                        <li><a href="dolar.html">Dólar</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" aria-haspopup="true">Esportes</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="luta.html">Luta</a></li>
+                        <li><a href="bet.html">Apostas esportivas</a></li>
+                        <li><a href="feminino.html">As Novas Rayssas</a></li>
+                        <li><a href="flav.html">Flávia e Averie</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#" aria-haspopup="true">Arte & Cultura</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="musica.html">Música</a></li>
+                        <li><a href="versace.html">Versace</a></li>
+                        <li><a href="bia.html">Filme Brasileiro</a></li>
+                        <li><a href="literatura.html">Literatura</a></li>
+                    </ul>
+                </li>
+                <li><a href="sobrenos.html">Sobre Nós</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="report-container">
+            <div class="report-card">
+                <h1 class="report-title">📢 Relate um Erro</h1>
+                <p class="report-desc">
+                    Encontrou um erro, link quebrado ou conteúdo incorreto? 
+                    Sua ajuda é essencial para a qualidade do nosso jornal. 
+                    Preencha o formulário abaixo e nos ajude a melhorar!
+                </p>
+
+                <form id="errorReportForm" class="report-form" novalidate>
+                    <div class="form-group">
+                        <label for="name">Seu nome (opcional)</label>
+                        <input type="text" id="name" name="name" placeholder="Como gostaria de ser chamado?">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Seu e-mail (opcional, para retorno)</label>
+                        <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="errorDesc">Descrição do erro <span class="required">*</span></label>
+                        <textarea id="errorDesc" name="message" rows="6" placeholder="Descreva detalhadamente o erro (página, comportamento esperado, o que ocorreu, etc.)"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Enviar relato</button>
+                    
+                    <div id="formFeedback" class="form-feedback"></div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <nav class="footer-nav">
+                <a href="relateerro.html" class="active">Reportar erro</a>
+                <a href="https://www.instagram.com/grupo.apolo.dancas.gregas/" target="_blank" rel="noopener noreferrer">Instagram</a>
+            </nav>
+            <p class="copyright">&copy; 2025 Jornal do 3º Ano de Ciências Humanas. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript específico para esta página -->
+    <script src="js/script.js" defer></script>
+</body>
+</html>
